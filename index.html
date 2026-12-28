@@ -725,9 +725,12 @@
         total += hits;
       });
       status.hidden = false;
+      var nf = new Intl.NumberFormat('ar-EG');
+      var label = total === 1 ? 'نتيجة واحدة' : (total === 2 ? 'نتيجتين' : (total <= 10 ? nf.format(total) + ' نتايج' : nf.format(total) + ' نتيجة'));
+      var safe = raw.replace(/[<>&]/g,'');
       status.innerHTML = total
-        ? '<span>نتايج البحث عن «' + raw.replace(/[<>&]/g,'') + '»: <b>' + total + '</b> عنصر</span><a class="btn btn--outline" style="padding:8px 16px;font-size:13.5px" href="#marble">روح للرخام</a>'
-        : '<span>مفيش نتايج لـ «' + raw.replace(/[<>&]/g,'') + '». جرّب اسم تاني أو ابعتلنا على واتساب.</span>';
+        ? '<span>لقينا <b>' + label + '</b> عن «' + safe + '»</span><a class="btn btn--outline" style="padding:8px 16px;font-size:13.5px" href="#marble">روح للرخام</a>'
+        : '<span>مفيش حاجة اسمها «' + safe + '». جرّب اسم تاني، أو ابعتلنا على واتساب ونجيبهولك.</span>';
     }
     if (q){ q.addEventListener('input', run); q.addEventListener('search', run); }
   })();
