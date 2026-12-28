@@ -1,6 +1,6 @@
 # مصادر صور الأنواع — شركة هاوس ماربل
 
-آخر تحديث: ٢٨ ديسمبر ٢٠٢٦ — ١٦ نوع بصور، و٣ أنواع اتشالت
+آخر تحديث: ٢٨ ديسمبر ٢٠٢٦ — ١٤ نوع بصور، و٥ أنواع اتشالت
 
 الصور دي صور بلاطات حقيقية من كتالوجين لموردين مصريين: **Godran Stones** (godranstone.com) و **Wesha Stones** (weshastones.com).
 اتحمّلت من صفحات الأنواع نفسها، كل صورة من صفحة النوع المطابق بالاسم.
@@ -12,11 +12,11 @@
 | رخام جلالة | marble-galala.jpg | https://godranstone.com/marble/galala-creamy/ | مطابق (Galala Creamy) |
 | صني منيا | marble-sunny-minya.jpg | https://godranstone.com/marble/sunny-minia/ | مطابق |
 | صني الشيخ فضل | marble-sunny-sheikh.jpg | https://godranstone.com/marble/sunny-sheikh-fadl/ | مطابق |
-| صني ذهبي | marble-sunny-gold.jpg | https://weshastones.com/marble/sunny-oro/ | مطابق (Sunny Oro) — دقة أقل ٤٥٠×٣٠٠ |
+| صني ذهبي | — | weshastones.com/marble/sunny-oro | **اتشال**: الصورة تكستشر مسطح من غير حامل |
 | سيلفيا | marble-selvia.jpg | https://godranstone.com/marble/white-silvia/ | مطابق (White Silvia / Silvia Menia) |
 | تريستا | marble-trista.jpg | https://godranstone.com/marble/sinai-pearl-teriesta-beige/ | مطابق (Tresta Beige) |
 | ميلي جراي | marble-milli-grey.jpg | https://godranstone.com/marble/milly-grey/ | مطابق |
-| رويال بيج | marble-royal-beige.jpg | https://weshastones.com/marble/royal-beige/ | مطابق |
+| رويال بيج | — | weshastones.com/marble/royal-beige | **اتشال**: الصورة تكستشر مسطح من غير حامل |
 | كريما إيجيبت | — | — | **اتشال من الموقع** (قرار مستر مصطفى: مفيش صورة مطابقة) |
 | نيو حلايب | granite-new-halayeb.jpg | https://godranstone.com/granite/new-halayeb/ | مطابق (رمادي بنقط سودا) |
 | حلايب | — | https://godranstone.com/granite/halayeb-white/ | **اتشال من الموقع**: المصدر بيسميه أبيض ومصادر تانية بتقول بني — مش مؤكد |
