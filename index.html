@@ -7,7 +7,6 @@
 <meta name="description" content="شركة هاوس ماربل للرخام والجرانيت: توريد وتركيب أنواع الرخام والجرانيت — جلالة، صني، سيلفيا، ميلي جراي، حلايب، جندولا، أسود أسوان. معاينة ومقاسات، قص وتشطيب، تركيبات وصيانة. اسأل على واتساب.">
 <meta property="og:title" content="شركة هاوس ماربل للرخام والجرانيت">
 <meta property="og:description" content="أنواع الرخام والجرانيت المشهورة في مصر، توريد وتركيب وصيانة. اسأل على واتساب.">
-<meta property="og:image" content="https://3alam-alatfal.github.io/marble-house/hero.jpg">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,7 +61,8 @@
 
   .hero{position:relative;min-height:min(84vh,760px);display:flex;align-items:center;color:#fff;isolation:isolate}
   .hero__bg{position:absolute;inset:0;z-index:-2;overflow:hidden}
-  .hero__bg img{width:100%;height:100%;object-fit:cover;object-position:center 42%}
+  .hero__bg{background:linear-gradient(135deg,#1a1613 0%,#2b241d 45%,#171310 100%)}
+  .hero__bg::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 85% at 80% 12%,rgba(198,163,90,.22),transparent 58%),radial-gradient(95% 70% at 8% 92%,rgba(198,163,90,.12),transparent 62%)}
   .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,8,6,.58) 0%,rgba(10,8,6,.30) 45%,rgba(10,8,6,.88) 100%)}
   .hero__in{padding:clamp(56px,8vw,110px) 0 clamp(40px,6vw,72px)}
   .hero h1{font-size:clamp(30px,4.6vw,56px);max-width:22ch;letter-spacing:0;line-height:1.5;text-wrap:balance}
@@ -99,6 +99,9 @@
   .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px rgba(22,19,15,.4)}
   .card__media{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--sand)}
   .card__media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card__media--flat{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:20px}
+  .card__media--flat .ph__name{font-family:var(--head);font-size:23px;line-height:1.35;letter-spacing:.01em}
+  .card__media--flat .ph__note{font-size:11.5px;letter-spacing:.14em;opacity:.6}
   .card:hover .card__media img{transform:scale(1.045)}
   .badge{position:absolute;top:12px;inset-inline-start:12px;background:rgba(22,19,15,.82);color:#f6ecd9;font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:100px;backdrop-filter:blur(4px)}
   .card__body{padding:19px 19px 20px;display:flex;flex-direction:column;gap:9px;flex:1}
@@ -224,7 +227,7 @@
   <div class="search-status" id="searchStatus" hidden></div>
 
   <section class="hero">
-    <div class="hero__bg"><img src="hero.jpg" alt="ألواح رخام وجرانيت في معرض الحجر" fetchpriority="high"></div>
+    <div class="hero__bg" aria-hidden="true"></div>
     <div class="wrap hero__in">
       <span class="hero__kicker">شركة هاوس ماربل للرخام والجرانيت</span>
       <h1>بنورّد ونركّب رخام وجرانيت على مقاس مكانك</h1>
@@ -292,8 +295,8 @@
       </div>
       <div class="grid grid--3">
         <article class="card reveal" data-s="رخام جلالة Galala بيج فاتح بعروق ناعمة، أشهر رخام مصري. متاح كلاسيك وإكسترا وبيرلاتو وجولد. أرضيات حوائط سلالم مداخل">
-          <div class="card__media">
-            <img src="marble-galala.jpg" alt="رخام جلالة" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#E4D9C7;color:#2a241c">
+            <span class="ph__name">رخام جلالة</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -306,8 +309,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="صني منيا Sunny Minya بيج دافي بعروق كريمية، من أكتر الأنواع طلبًا في الصالات والمداخل. أرضيات صالات مداخل">
-          <div class="card__media">
-            <img src="marble-sunny-minya.jpg" alt="صني منيا" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#E0CFB2;color:#2a241c">
+            <span class="ph__name">صني منيا</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -320,8 +323,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="صني الشيخ فضل Sunny Sheikh Fadl ذهبي غامق بمساحات لون أوضح، بيدّي إحساس فخم في المساحات الكبيرة. أرضيات حوائط واجهات">
-          <div class="card__media">
-            <img src="marble-sunny-sheikh.jpg" alt="صني الشيخ فضل" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#D6C097;color:#2a241c">
+            <span class="ph__name">صني الشيخ فضل</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -334,8 +337,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="صني ذهبي Sunny Gold بيج ذهبي بلمعة قوية، حلو مع الإضاءة الدافية والخشب الغامق. أرضيات صالات سلالم">
-          <div class="card__media">
-            <img src="marble-sunny-gold.jpg" alt="صني ذهبي" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#DFC79A;color:#2a241c">
+            <span class="ph__name">صني ذهبي</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -348,8 +351,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="سيلفيا Selvia عاجي فاتح بعروق رمادية هادية، نضيف للمساحات الصغيرة والحمامات. أرضيات حوائط حمامات">
-          <div class="card__media">
-            <img src="marble-selvia.jpg" alt="سيلفيا" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#ECE6D8;color:#2a241c">
+            <span class="ph__name">سيلفيا</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -362,8 +365,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="تريستا Trista بيج بعروق بني ورمادي مايلة، شكل عصري وهادي. أرضيات حوائط مداخل">
-          <div class="card__media">
-            <img src="marble-trista.jpg" alt="تريستا" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#DCCFBF;color:#2a241c">
+            <span class="ph__name">تريستا</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -376,8 +379,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="ميلي جراي Milli Grey رمادي فاتح بعروق بيضا، الاختيار الهادي للمودرن. أرضيات حوائط مطابخ">
-          <div class="card__media">
-            <img src="marble-milli-grey.jpg" alt="ميلي جراي" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#DCDAD4;color:#2a241c">
+            <span class="ph__name">ميلي جراي</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -390,8 +393,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="رويال بيج Royal Beige بيج غني دافي، كلاسيك ومريح للعين، وبيمشي مع أي ديكور. أرضيات حوائط سلالم">
-          <div class="card__media">
-            <img src="marble-royal-beige.jpg" alt="رويال بيج" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#DACAB4;color:#2a241c">
+            <span class="ph__name">رويال بيج</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -404,8 +407,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="كريما إيجيبت Crema Egypt كريمي فاتح بعروق رمادية خفيفة، من أنضف الأنواع للمطابخ والحمامات. مطابخ حمامات حوائط">
-          <div class="card__media">
-            <img src="marble-crema.jpg" alt="كريما إيجيبت" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#E8E0D0;color:#2a241c">
+            <span class="ph__name">كريما إيجيبت</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -435,8 +438,8 @@
       </div>
       <div class="grid grid--3">
         <article class="card reveal" data-s="نيو حلايب New Halayeb أحمر غامق بنقط سودا، من أشهر الجرانيت المصري وأكتره طلبًا. أسطح مطابخ أرضيات واجهات">
-          <div class="card__media">
-            <img src="granite-new-halayeb.jpg" alt="نيو حلايب" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#7E4640;color:#f6ecd9">
+            <span class="ph__name">نيو حلايب</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -449,8 +452,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="حلايب Halayeb أحمر نبيتي غامق بنقط ناعمة، قوي ومقاوم للخدش. أسطح مطابخ أرضيات">
-          <div class="card__media">
-            <img src="granite-halayeb.jpg" alt="حلايب" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#743a35;color:#f6ecd9">
+            <span class="ph__name">حلايب</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -463,8 +466,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="جندولا Gondola بني ورمادي بنقط ناعمة، شكل هادي وبيدّي دفء. أسطح أرضيات سلالم">
-          <div class="card__media">
-            <img src="granite-gondola.jpg" alt="جندولا" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#847568;color:#f6ecd9">
+            <span class="ph__name">جندولا</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -477,8 +480,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="رمادي الشركة Company Grey رمادي بنقط أبيض وأسود. متاح فاتح وغامق ومحروق. أسطح أرضيات واجهات">
-          <div class="card__media">
-            <img src="granite-company-grey.jpg" alt="رمادي الشركة" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#87857f;color:#f6ecd9">
+            <span class="ph__name">رمادي الشركة</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -491,8 +494,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="أبيض سفاجا White Safaga أبيض ورمادي فاتح بنقط سودا، لامع ونضيف وبيفتح المكان. أسطح حوائط أرضيات">
-          <div class="card__media">
-            <img src="granite-white-safaga.jpg" alt="أبيض سفاجا" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#D2D0C8;color:#2a241c">
+            <span class="ph__name">أبيض سفاجا</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -505,8 +508,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="أسود أسوان Aswan Black أسود لامع بنقط فضية، أشهر جرانيت لأسطح المطابخ في مصر. أسطح مطابخ أرضيات مداخل">
-          <div class="card__media">
-            <img src="granite-aswan-black.jpg" alt="أسود أسوان" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#3a3835;color:#f6ecd9">
+            <span class="ph__name">أسود أسوان</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -519,8 +522,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="أحمر أسوان Aswan Red أحمر طوبي بنقط سودا، قوي للاستخدام التقيل والمساحات الكبيرة. أسطح أرضيات واجهات">
-          <div class="card__media">
-            <img src="granite-aswan-red.jpg" alt="أحمر أسوان" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#8c433a;color:#f6ecd9">
+            <span class="ph__name">أحمر أسوان</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -533,8 +536,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="الرمادي الأسواني Aswan Grey رمادي غامق بنقط بيضا، مقاوم للبقع وسهل التنضيف. أسطح أرضيات">
-          <div class="card__media">
-            <img src="granite-aswan-grey.jpg" alt="الرمادي الأسواني" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#67645f;color:#f6ecd9">
+            <span class="ph__name">الرمادي الأسواني</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -547,8 +550,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="روزا النصر Rosa El Nasr وردي ترابي بنقط رمادية، لون دافي ومميز. أسطح حوائط">
-          <div class="card__media">
-            <img src="granite-rosa-nasr.jpg" alt="روزا النصر" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#a4786f;color:#f6ecd9">
+            <span class="ph__name">روزا النصر</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
@@ -561,8 +564,8 @@
           </div>
         </article>
         <article class="card reveal" data-s="روزا هودي Rosa Houdi وردي محمر بنقط غامقة، لون جريء للمداخل والأسطح. أسطح أرضيات">
-          <div class="card__media">
-            <img src="granite-rosa-houdi.jpg" alt="روزا هودي" loading="lazy">
+          <div class="card__media card__media--flat" style="background:#98605a;color:#f6ecd9">
+            <span class="ph__name">روزا هودي</span><span class="ph__note">الصورة قريبًا</span>
             <span class="badge">توريد وتركيب</span>
           </div>
           <div class="card__body">
