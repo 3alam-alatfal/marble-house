@@ -1,26 +1,24 @@
 # صور الأنواع — هاوس ماربل
 
-قسم المنتجات فيه ١٦ نوع بصور حقيقية (٨ رخام + ٨ جرانيت).
+قسم المنتجات فيه 14 نوع بصور حقيقية، وكل نوع ليه صفحة تفاصيل (`<slug>.html`).
 
 الصور في جذر الريبو باسم `<slug>.jpg`. عشان تبدّل صورة: حطّ الصورة الجديدة بنفس اسم الملف وارفعها — مفيش تغيير في الكود.
 
-مقاس الكارت بيعرض الصورة كاملة (مربّعة)، فالأفضل صورة مربّعة أو أفقية مش أقل من ٨٠٠ بكسل، فيها البلاطة على حاملها والخلفية ظاهرة.
+شرط الصور: بلاطة على حامل + خلفية معرض ظاهرة (زي كتالوج الموردين). الصور المسطحة أو التكستشر مرفوضة.
 
-| النوع | اسم الملف |
-|---|---|
-| رخام جلالة | `marble-galala.jpg` |
-| صني منيا | `marble-sunny-minya.jpg` |
-| صني الشيخ فضل | `marble-sunny-sheikh.jpg` |
-| صني ذهبي | `marble-sunny-gold.jpg` |
-| سيلفيا | `marble-selvia.jpg` |
-| تريستا | `marble-trista.jpg` |
-| ميلي جراي | `marble-milli-grey.jpg` |
-| رويال بيج | `marble-royal-beige.jpg` |
-| نيو حلايب | `granite-new-halayeb.jpg` |
-| جندولا | `granite-gondola.jpg` |
-| أبيض سفاجا | `granite-white-safaga.jpg` |
-| أسود أسوان | `granite-aswan-black.jpg` |
-| أحمر أسوان | `granite-aswan-red.jpg` |
-| الرمادي الأسواني | `granite-aswan-grey.jpg` |
-| روزا النصر | `granite-rosa-nasr.jpg` |
-| روزا هودي | `granite-rosa-houdi.jpg` |
+| النوع | الصورة | صفحة التفاصيل |
+|---|---|---|
+| رخام جلالة | `marble-galala.jpg` | `marble-galala.html` |
+| صني منيا | `marble-sunny-minya.jpg` | `marble-sunny-minya.html` |
+| صني الشيخ فضل | `marble-sunny-sheikh.jpg` | `marble-sunny-sheikh.html` |
+| سيلفيا | `marble-selvia.jpg` | `marble-selvia.html` |
+| تريستا | `marble-trista.jpg` | `marble-trista.html` |
+| ميلي جراي | `marble-milli-grey.jpg` | `marble-milli-grey.html` |
+| نيو حلايب | `granite-new-halayeb.jpg` | `granite-new-halayeb.html` |
+| جندولا | `granite-gondola.jpg` | `granite-gondola.html` |
+| أبيض سفاجا | `granite-white-safaga.jpg` | `granite-white-safaga.html` |
+| أسود أسوان | `granite-aswan-black.jpg` | `granite-aswan-black.html` |
+| أحمر أسوان | `granite-aswan-red.jpg` | `granite-aswan-red.html` |
+| الرمادي الأسواني | `granite-aswan-grey.jpg` | `granite-aswan-grey.html` |
+| روزا النصر | `granite-rosa-nasr.jpg` | `granite-rosa-nasr.html` |
+| روزا هودي | `granite-rosa-houdi.jpg` | `granite-rosa-houdi.html` |
