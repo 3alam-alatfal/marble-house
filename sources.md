@@ -1,6 +1,6 @@
 # مصادر صور الأنواع — شركة هاوس ماربل
 
-آخر تحديث: ٢٨ ديسمبر ٢٠٢٦ — ١٦ نوع بصور، ٣ من غير صور
+آخر تحديث: ٢٨ ديسمبر ٢٠٢٦ — ١٦ نوع بصور، و٣ أنواع اتشالت
 
 الصور دي صور بلاطات حقيقية من كتالوجين لموردين مصريين: **Godran Stones** (godranstone.com) و **Wesha Stones** (weshastones.com).
 اتحمّلت من صفحات الأنواع نفسها، كل صورة من صفحة النوع المطابق بالاسم.
@@ -17,9 +17,9 @@
 | تريستا | marble-trista.jpg | https://godranstone.com/marble/sinai-pearl-teriesta-beige/ | مطابق (Tresta Beige) |
 | ميلي جراي | marble-milli-grey.jpg | https://godranstone.com/marble/milly-grey/ | مطابق |
 | رويال بيج | marble-royal-beige.jpg | https://weshastones.com/marble/royal-beige/ | مطابق |
-| كريما إيجيبت | — كارت لون بدون صورة | — | مفيش صورة مطابقة |
+| كريما إيجيبت | — | — | **اتشال من الموقع** (قرار مستر مصطفى: مفيش صورة مطابقة) |
 | نيو حلايب | granite-new-halayeb.jpg | https://godranstone.com/granite/new-halayeb/ | مطابق (رمادي بنقط سودا) |
-| حلايب | — كارت لون بدون صورة (معلّق) | https://godranstone.com/granite/halayeb-white/ | **مش مؤكد**: المصدر بيسميه Halayeb White وأغلب المصادر التانية بتقول حلايب بني — مستني تأكيد |
+| حلايب | — | https://godranstone.com/granite/halayeb-white/ | **اتشال من الموقع**: المصدر بيسميه أبيض ومصادر تانية بتقول بني — مش مؤكد |
 | جندولا | granite-gondola.jpg | https://godranstone.com/granite/gandola/ | مطابق (وردي) |
 | رمادي الشركة | — كارت لون بدون صورة | — | مفيش صورة مطابقة (Grey El Sherka) |
 | أبيض سفاجا | granite-white-safaga.jpg | https://godranstone.com/granite/white-safaga/ | مطابق |
