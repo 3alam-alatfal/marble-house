@@ -145,6 +145,17 @@
   .ftr .iconbtn{border-color:rgba(255,255,255,.2);color:rgba(248,244,238,.8)}
   .ftr .iconbtn:hover{background:#fff;color:var(--ink)}
 
+  .search{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:100px;padding:9px 14px;flex:1 1 auto;max-width:320px;min-width:150px}
+  .search:focus-within{border-color:var(--gold)}
+  .search__ico{width:17px;height:17px;fill:var(--muted);flex:0 0 auto}
+  .search input{border:0;outline:0;background:transparent;font-family:var(--body);font-size:14.5px;width:100%;color:var(--ink)}
+  .search input::-webkit-search-cancel-button{cursor:pointer}
+  .search-status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:18px auto 0;max-width:var(--max);font-size:15px;color:var(--ink-2)}
+  .search-status[hidden]{display:none}
+  .search-status b{color:var(--gold);font-weight:800}
+  .is-filtered .sec--hidden{display:none}
+  .card.flash,.svc.flash,.work.flash{outline:2px solid var(--gold);outline-offset:3px}
+
   .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
 
@@ -152,7 +163,8 @@
   @media (max-width:760px){
     body{font-size:16.5px}
     .nav{display:none}
-    .hdr__in{height:66px;gap:10px}
+    .hdr__in{height:auto;flex-wrap:wrap;padding:10px 0 12px;gap:10px}
+    .search{order:3;flex:1 1 100%;max-width:none}
     .hdr__acts{margin-inline-start:auto;gap:8px}
     .hdr .btn{padding:11px 16px;font-size:14px}
     .brand__mark{width:38px;height:38px;border-radius:10px;font-size:18px}
@@ -190,6 +202,10 @@
         <span class="brand__en">House Marble</span>
       </span>
     </a>
+    <form class="search" role="search" onsubmit="return false">
+      <svg class="search__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 1 0 4.55 13.46l4.24 4.24 1.42-1.42-4.24-4.24A7.5 7.5 0 0 0 10.5 3Zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z"/></svg>
+      <input id="q" type="search" placeholder="دوّر على رخام أو جرانيت أو خدمة" autocomplete="off" aria-label="بحث في الموقع">
+    </form>
     <nav class="nav">
       <a href="#works">أعمالنا</a>
       <a href="#marble">الرخام</a>
@@ -205,6 +221,7 @@
 </header>
 
 <main id="top">
+  <div class="search-status" id="searchStatus" hidden></div>
 
   <section class="hero">
     <div class="hero__bg"><img src="hero.jpg" alt="ألواح رخام وجرانيت في معرض الحجر" fetchpriority="high"></div>
@@ -217,6 +234,7 @@
         <a class="btn btn--ghost btn--lg" href="#marble">شوف الأنواع</a>
       </div>
       <div class="hero__facts">
+        <span><i class="dot"></i>٢١ سنة خبرة في المجال</span>
         <span><i class="dot"></i>توريد وتركيب</span>
         <span><i class="dot"></i>معاينة ومقاسات</span>
         <span><i class="dot"></i>تركيبات</span>
@@ -230,7 +248,7 @@
       <div class="sec__head reveal">
         <p class="eyebrow">أعمالنا السابقة</p>
         <h2>شغل ناس شافته بعينها</h2>
-        <p class="lead">واجهات وكافيهات ومطاعم وفلل، اشتغلنا فيها رخام وجرانيت من التوريد للتركيب.</p>
+        <p class="lead">٢١ سنة خبرة في المجال. واجهات وكافيهات ومطاعم وفلل، اشتغلنا فيها رخام وجرانيت من التوريد للتركيب.</p>
       </div>
       <div class="works">
         <div class="work reveal">
@@ -273,7 +291,7 @@
         <p class="lead">الأنواع المشهورة في السوق المصري. كل نوع بنورده ونقيسه ونركّبه.</p>
       </div>
       <div class="grid grid--3">
-        <article class="card reveal">
+        <article class="card reveal" data-s="رخام جلالة Galala بيج فاتح بعروق ناعمة، أشهر رخام مصري. متاح كلاسيك وإكسترا وبيرلاتو وجولد. أرضيات حوائط سلالم مداخل">
           <div class="card__media">
             <img src="marble-galala.jpg" alt="رخام جلالة" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -287,7 +305,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="صني منيا Sunny Minya بيج دافي بعروق كريمية، من أكتر الأنواع طلبًا في الصالات والمداخل. أرضيات صالات مداخل">
           <div class="card__media">
             <img src="marble-sunny-minya.jpg" alt="صني منيا" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -301,7 +319,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="صني الشيخ فضل Sunny Sheikh Fadl ذهبي غامق بمساحات لون أوضح، بيدّي إحساس فخم في المساحات الكبيرة. أرضيات حوائط واجهات">
           <div class="card__media">
             <img src="marble-sunny-sheikh.jpg" alt="صني الشيخ فضل" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -315,7 +333,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="صني ذهبي Sunny Gold بيج ذهبي بلمعة قوية، حلو مع الإضاءة الدافية والخشب الغامق. أرضيات صالات سلالم">
           <div class="card__media">
             <img src="marble-sunny-gold.jpg" alt="صني ذهبي" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -329,7 +347,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="سيلفيا Selvia عاجي فاتح بعروق رمادية هادية، نضيف للمساحات الصغيرة والحمامات. أرضيات حوائط حمامات">
           <div class="card__media">
             <img src="marble-selvia.jpg" alt="سيلفيا" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -343,7 +361,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="تريستا Trista بيج بعروق بني ورمادي مايلة، شكل عصري وهادي. أرضيات حوائط مداخل">
           <div class="card__media">
             <img src="marble-trista.jpg" alt="تريستا" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -357,7 +375,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="ميلي جراي Milli Grey رمادي فاتح بعروق بيضا، الاختيار الهادي للمودرن. أرضيات حوائط مطابخ">
           <div class="card__media">
             <img src="marble-milli-grey.jpg" alt="ميلي جراي" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -371,7 +389,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="رويال بيج Royal Beige بيج غني دافي، كلاسيك ومريح للعين، وبيمشي مع أي ديكور. أرضيات حوائط سلالم">
           <div class="card__media">
             <img src="marble-royal-beige.jpg" alt="رويال بيج" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -385,7 +403,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="كريما إيجيبت Crema Egypt كريمي فاتح بعروق رمادية خفيفة، من أنضف الأنواع للمطابخ والحمامات. مطابخ حمامات حوائط">
           <div class="card__media">
             <img src="marble-crema.jpg" alt="كريما إيجيبت" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -416,7 +434,7 @@
         <p class="lead">للأسطح والمطابخ والأرضيات اللي بتشيل شغل تقيل. صلب، مش بيتأثر بالحرارة، وسهل التنضيف.</p>
       </div>
       <div class="grid grid--3">
-        <article class="card reveal">
+        <article class="card reveal" data-s="نيو حلايب New Halayeb أحمر غامق بنقط سودا، من أشهر الجرانيت المصري وأكتره طلبًا. أسطح مطابخ أرضيات واجهات">
           <div class="card__media">
             <img src="granite-new-halayeb.jpg" alt="نيو حلايب" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -430,7 +448,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="حلايب Halayeb أحمر نبيتي غامق بنقط ناعمة، قوي ومقاوم للخدش. أسطح مطابخ أرضيات">
           <div class="card__media">
             <img src="granite-halayeb.jpg" alt="حلايب" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -444,7 +462,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="جندولا Gondola بني ورمادي بنقط ناعمة، شكل هادي وبيدّي دفء. أسطح أرضيات سلالم">
           <div class="card__media">
             <img src="granite-gondola.jpg" alt="جندولا" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -458,7 +476,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="رمادي الشركة Company Grey رمادي بنقط أبيض وأسود. متاح فاتح وغامق ومحروق. أسطح أرضيات واجهات">
           <div class="card__media">
             <img src="granite-company-grey.jpg" alt="رمادي الشركة" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -472,7 +490,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="أبيض سفاجا White Safaga أبيض ورمادي فاتح بنقط سودا، لامع ونضيف وبيفتح المكان. أسطح حوائط أرضيات">
           <div class="card__media">
             <img src="granite-white-safaga.jpg" alt="أبيض سفاجا" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -486,7 +504,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="أسود أسوان Aswan Black أسود لامع بنقط فضية، أشهر جرانيت لأسطح المطابخ في مصر. أسطح مطابخ أرضيات مداخل">
           <div class="card__media">
             <img src="granite-aswan-black.jpg" alt="أسود أسوان" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -500,7 +518,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="أحمر أسوان Aswan Red أحمر طوبي بنقط سودا، قوي للاستخدام التقيل والمساحات الكبيرة. أسطح أرضيات واجهات">
           <div class="card__media">
             <img src="granite-aswan-red.jpg" alt="أحمر أسوان" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -514,7 +532,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="الرمادي الأسواني Aswan Grey رمادي غامق بنقط بيضا، مقاوم للبقع وسهل التنضيف. أسطح أرضيات">
           <div class="card__media">
             <img src="granite-aswan-grey.jpg" alt="الرمادي الأسواني" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -528,7 +546,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="روزا النصر Rosa El Nasr وردي ترابي بنقط رمادية، لون دافي ومميز. أسطح حوائط">
           <div class="card__media">
             <img src="granite-rosa-nasr.jpg" alt="روزا النصر" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -542,7 +560,7 @@
             </div>
           </div>
         </article>
-        <article class="card reveal">
+        <article class="card reveal" data-s="روزا هودي Rosa Houdi وردي محمر بنقط غامقة، لون جريء للمداخل والأسطح. أسطح أرضيات">
           <div class="card__media">
             <img src="granite-rosa-houdi.jpg" alt="روزا هودي" loading="lazy">
             <span class="badge">توريد وتركيب</span>
@@ -567,22 +585,22 @@
         <p class="lead">الخدمة مش بس بيع خامة. بنمشي معاك لحد ما المكان يخلص ويبقى جاهز.</p>
       </div>
       <div class="grid grid--4">
-        <div class="svc reveal">
+        <div class="svc reveal" data-s="خدمة توريد رخام وجرانيت ألواح مقاسات">
           <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg></span>
           <h3>توريد</h3>
           <p>ألواح ومقاسات مقطوعة من الرخام والجرانيت، بنجيبها لحد المكان.</p>
         </div>
-        <div class="svc reveal">
+        <div class="svc reveal" data-s="خدمة توريد رخام وجرانيت ألواح مقاسات">
           <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="7" height="7" rx="1"/><rect x="14" y="4" width="7" height="7" rx="1"/><rect x="3" y="15" width="7" height="5" rx="1"/><path d="M14 15h7v5h-7z"/></svg></span>
           <h3>تركيبات</h3>
           <p>تركيب أرضيات وحوائط وأسطح وسلالم بمواد لاصقة مناسبة لكل خامة.</p>
         </div>
-        <div class="svc reveal">
+        <div class="svc reveal" data-s="خدمة توريد رخام وجرانيت ألواح مقاسات">
           <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.6 4.2L18 8.8l-4.4 1.6L12 14.6l-1.6-4.2L6 8.8l4.4-1.6z"/><path d="M18 14.5l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z"/></svg></span>
           <h3>صيانة وتلميع</h3>
           <p>تلميع وتنضيف عميق للرخام والجرانيت القديم، وسد العروق والشروخ.</p>
         </div>
-        <div class="svc reveal">
+        <div class="svc reveal" data-s="خدمة توريد رخام وجرانيت ألواح مقاسات">
           <span class="svc__ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17l7-7 4 4-7 7H3z"/><path d="M14 6l4 4"/><path d="M16.5 3.5l4 4-2 2-4-4z"/><path d="M9 4v3M7.5 5.5h3"/></svg></span>
           <h3>معاينة ومقاسات</h3>
           <p>معاينة في المكان وأخذ المقاسات، وحساب الكمية قبل ما تدفع.</p>
@@ -668,6 +686,50 @@
       entries.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
     }, {rootMargin:"0px 0px -8% 0px", threshold:0.06});
     els.forEach(function(el){ io.observe(el); });
+
+    // ---- live search ----
+    var q = document.getElementById('q');
+    var status = document.getElementById('searchStatus');
+    var sections = [
+      {el: document.getElementById('works'), items: [].slice.call(document.querySelectorAll('#works .work'))},
+      {el: document.getElementById('marble'), items: [].slice.call(document.querySelectorAll('#marble .card'))},
+      {el: document.getElementById('granite'), items: [].slice.call(document.querySelectorAll('#granite .card'))},
+      {el: document.getElementById('services'), items: [].slice.call(document.querySelectorAll('#services .svc'))}
+    ];
+    sections.forEach(function(s){ s.items.forEach(function(it){ it.setAttribute('data-s', it.getAttribute('data-s') || it.textContent); }); });
+    function norm(t){
+      return (t||'').toLowerCase()
+        .replace(/[ً-ٰٟۖ-ۭ]/g,'')
+        .replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/ؤ/g,'و').replace(/ئ/g,'ي')
+        .replace(/\s+/g,' ').trim();
+    }
+    function run(){
+      var raw = q.value.trim();
+      var needle = norm(raw);
+      document.body.classList.toggle('is-filtered', needle.length >= 2);
+      if (needle.length < 2){
+        sections.forEach(function(s){ s.el.classList.remove('sec--hidden'); s.items.forEach(function(it){ it.style.display=''; }); });
+        status.hidden = true; status.innerHTML = '';
+        return;
+      }
+      var total = 0;
+      sections.forEach(function(s){
+        var hits = 0;
+        s.items.forEach(function(it){
+          var hit = norm(it.getAttribute('data-s')).indexOf(needle) !== -1;
+          it.style.display = hit ? '' : 'none';
+          it.classList.toggle('flash', hit);
+          if (hit) hits++;
+        });
+        s.el.classList.toggle('sec--hidden', hits === 0);
+        total += hits;
+      });
+      status.hidden = false;
+      status.innerHTML = total
+        ? '<span>نتايج البحث عن «' + raw.replace(/[<>&]/g,'') + '»: <b>' + total + '</b> عنصر</span><a class="btn btn--outline" style="padding:8px 16px;font-size:13.5px" href="#marble">روح للرخام</a>'
+        : '<span>مفيش نتايج لـ «' + raw.replace(/[<>&]/g,'') + '». جرّب اسم تاني أو ابعتلنا على واتساب.</span>';
+    }
+    if (q){ q.addEventListener('input', run); q.addEventListener('search', run); }
   })();
 </script>
 </body>
